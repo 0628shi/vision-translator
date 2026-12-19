@@ -1,0 +1,20 @@
+# 敏感配置（含 API Key / 百度密钥），切勿提交
+translator_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller 中间产物
+build/
+
+# 临时文件 / 授权流程状态
+.gh_flow/
+
+# 与项目无关的个人文件
+个人社会保险补贴申请表*.pdf
+dc-v1.jsonl
+
+# 旧版本源码（当前版本为 视觉翻译4.py）
+视觉翻译.py
+视觉翻译2.0.py
